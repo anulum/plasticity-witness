@@ -20,6 +20,7 @@ PLASTICITY-WITNESS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/plasticity-witness)](https://api.reuse.software/info/github.com/anulum/plasticity-witness)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17623/badge)](https://www.bestpractices.dev/projects/17623)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985844.svg)](https://doi.org/10.5281/zenodo.24985844)
 
 Plasticity Witness is being built to compare learning-rule updates against an independent reference, preserving the actual rule, numerical realization, complete stimulus and observed state. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed learning-rule comparison package, plasticity runner, public plasticity-analysis command or qualified learning report.
 
@@ -47,7 +48,7 @@ A report will bind the source rule, independent oracle reference, full pairing, 
 
 ## Documentation and support
 
-Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released package, performed learning protocol, independent numerical validation, measured fabric result, DOI or hosted service is claimed.
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released package, performed learning protocol, independent numerical validation, measured fabric result or hosted service is claimed.
 
 ## Licence
 

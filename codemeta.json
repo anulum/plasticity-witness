@@ -1,0 +1,29 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Plasticity Witness",
+  "description": "Architecture-only repository validation tooling and design for independent source-bound learning-rule comparison. No learning oracle, protocol runner, qualified learning report or physical measurement is released.",
+  "version": "0.1.0",
+  "datePublished": "2026-12-08",
+  "identifier": "https://doi.org/10.5281/zenodo.24985844",
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "codeRepository": "https://github.com/anulum/plasticity-witness",
+  "issueTracker": "https://github.com/anulum/plasticity-witness/issues",
+  "readme": "https://github.com/anulum/plasticity-witness/blob/main/README.md",
+  "url": "https://anulum.li/",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0009-3560-0851",
+      "givenName": "Miroslav",
+      "familyName": "Šotek"
+    }
+  ],
+  "keywords": [
+    "learning-rule comparison",
+    "synaptic plasticity",
+    "stochastic computing",
+    "reproducibility"
+  ],
+  "programmingLanguage": "Python"
+}

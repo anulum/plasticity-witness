@@ -12,10 +12,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "PLASTICITY-WITNESS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "99452485022e96e5d6412fba153b18a999d3907fdfe9d8f26a19b8b0c6d872e7",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "1e62df45b39fbe546fb102541815c369d10935a5ab58b8b9405db00397610764",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
